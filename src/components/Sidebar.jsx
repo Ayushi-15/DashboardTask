@@ -32,10 +32,9 @@ export default function Sidebar({ isOpen, onClose }) {
           onClick={onClose}
         />
       )}
-
       <aside
         className={`
-          fixed top-0 left-0 z-30 h-full w-52  py-6
+          fixed top-0 left-0 z-30 h-full w-52 bg-green-600 py-6
           transform transition-transform duration-300 ease-in-out
           md:static md:translate-x-0 md:z-auto md:min-h-screen
           ${isOpen ? "translate-x-0" : "-translate-x-full"}
@@ -60,7 +59,7 @@ export default function Sidebar({ isOpen, onClose }) {
           items={items}
           theme="dark"
           defaultOpenKeys={["2"]}
-          className="border-none "
+          className="border-none !bg-green-600"
         />
       </aside>
     </>
